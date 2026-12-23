@@ -1,3 +1,10 @@
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="pinku-dark.svg">
+    <img alt="Pinku, whose mood follows my commits" src="pinku-light.svg" width="830">
+  </picture>
+</p>
+
 ## Hi there 👋
 
 <!--

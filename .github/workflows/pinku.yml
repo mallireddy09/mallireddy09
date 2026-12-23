@@ -1,0 +1,17 @@
+name: pinku
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pinku:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: mallireddy09/pinku@main
+        with:
+          name: Mallikarjun Reddy
+          role: Building data systems at NVIDIA
+          fields: previously at Microsoft & Uber
