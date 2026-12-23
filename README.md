@@ -5,7 +5,6 @@
   </picture>
 </p>
 
-## Hi there 👋
 
 <!--
 **mallireddy09/mallireddy09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
